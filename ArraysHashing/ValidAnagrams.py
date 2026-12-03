@@ -16,6 +16,6 @@ if __name__ == "__main__":
     t="nagarai"
     print(isValidAnagram(s,t))
 """
-I used Hashmaps for this . Remember Hashmaps and Dictories are same Don't get confuse.
+I used Hashmaps for this . Remember Hashmaps and Dictories are same Don't get confused.
 """
          
