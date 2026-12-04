@@ -12,5 +12,6 @@ if __name__ == "__main__":
     strs = ["eat", "tea", "tan", "ate", "nat", "bat"]
     print(groupAnagrams(strs))
 
-""" I used hashmaps to solve this problems. remember used ASCII values too. ord('a')=97,
-ord('b')=98,........       remember that in the problem they mentioned there is only lowercase letters only so we used 26 empty container to mark the count of each letter in the word ."""
+""" I used hashmaps to solve this problems. remember used ASCII values too. ord('a')=97,ord('b')=98,........ 
+ remember that in the problem they mentioned there is only lowercase letters only so we used 26 empty 
+ container to mark the count of each letter in the word ."""
