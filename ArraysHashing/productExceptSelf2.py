@@ -7,7 +7,7 @@ def productExceptSelf2(nums):
         prefix *= nums[i]
     suffix=1
     for i in range(n-1,-1,-1):
-        result[i]=suffix
+        result[i]*=suffix
         suffix *= nums[i]
     return result
 if __name__ == "__main__":
