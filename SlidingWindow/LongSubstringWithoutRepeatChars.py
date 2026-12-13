@@ -14,3 +14,4 @@ def LongSubstringWithoutRepeatingChars(s):
 if __name__ == "__main__":
     s="abcabcbb"
     print(LongSubstringWithoutRepeatingChars(s))
+""" I USED SLIDING WINDOW PATTERN"""
