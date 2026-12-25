@@ -15,3 +15,7 @@ if __name__ == "__main__":
     print(searchInsertPostion([1, 3, 5, 6], 2))
     print(searchInsertPostion([1, 3, 5, 6], 7))
     print(searchInsertPostion([1, 3, 5, 6], 0))
+"""
+In this problemi used Binary Search pattern to solve.
+Remember the template it is same as BinarySearch.py problem but return l insited of -1
+"""
