@@ -8,7 +8,7 @@ def findMinRotatedSortedArray(nums):
             l=mid+1
         else:
             r=mid
-    return l
+    return nums[l]
 if __name__ == "__main__":
-    nums = [4, 5, 6, 7, 0, 1, 2]
+    nums = [1, 2, 3, 4, 5]
     print(findMinRotatedSortedArray(nums))
